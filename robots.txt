@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ahnafftahmidd-spec.github.io/sitemap.xml
