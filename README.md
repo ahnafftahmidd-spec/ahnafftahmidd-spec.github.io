@@ -1,11 +1,15 @@
-# Ahnaf Tahmid — Portfolio
+# Selected Engineering Projects
 
-Personal portfolio site for [Ahnaf Tahmid](https://ahnafftahmidd-spec.github.io/).
+A minimal portfolio of engineering projects and technical experiments.
+
+## Projects
+- **AERIS-2** — autonomous Y-tricopter engineering project, currently in development.
+- **AERIS-1** — ESP32-based aircraft telemetry experiment with a browser monitoring dashboard.
 
 ## Stack
 - Static HTML and CSS
-- Hosted with GitHub Pages
-- Search metadata, canonical URL, structured data, robots.txt, and sitemap.xml
+- GitHub Pages
+- Search metadata, canonical URL, robots.txt, and sitemap.xml
 
 ## Deployment
-This repository is named `ahnafftahmidd-spec.github.io`. GitHub Pages can serve the site from the `main` branch root once Pages is enabled in repository settings.
+This repository can be served with GitHub Pages from the `main` branch root.
